@@ -1,36 +1,73 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CityCare Hospital: services, doctors and online appointment booking.">
+<title>CityCare Hospital | Services, Doctors and Appointments</title>
 <link rel="stylesheet" href="design.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="top">
-  <div class="logo-text">CityCare Hospital</div>
-  <div class="menu">
-    <span onclick="go('services')">Services</span>
-    <span onclick="go('doctors')">Doctors</span>
-    <span onclick="go('book')">Book Appointment</span>
-  </div>
-</div>
+<header class="site-header">
+  <p class="brand">CityCare Hospital</p>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#book">Book Appointment</a></li>
+    </ul>
+  </nav>
+</header>
 
-<div class="banner">
-  <img src="hospital.svg">
-  <div class="big">Caring for you, every day</div>
-  <div class="small">24x7 emergency care, expert doctors and modern facilities.</div>
-</div>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img src="hospital.svg" alt="CityCare Hospital building with a red medical cross" width="400" height="220">
+    <h1 id="hero-title">Caring for you, every day</h1>
+    <p>24x7 emergency care, expert doctors and modern facilities.</p>
+  </section>
 
-<div class="box" id="services">
-  <div class="title">Our Services</div>
-  <div class="row">
-    <div class="card"><div class="sub">Emergency Care</div><div class="small">Round-the-clock trauma and emergency treatment.</div></div>
-    <div class="card"><div class="sub">Cardiology</div><div class="small">Heart checks, ECG, echo and cardiac consultation.</div></div>
-    <div class="card"><div class="sub">Paediatrics</div><div class="small">Child healthcare, vaccination and growth monitoring.</div></div>
-  </div>
-</div>
+  <section id="services" aria-labelledby="services-title">
+    <h2 id="services-title">Our Services</h2>
+    <div class="row">
+      <article><h3>Emergency Care</h3><p>Round-the-clock trauma and emergency treatment.</p></article>
+      <article><h3>Cardiology</h3><p>Heart checks, ECG, echo and cardiac consultation.</p></article>
+      <article><h3>Paediatrics</h3><p>Child healthcare, vaccination and growth monitoring.</p></article>
+    </div>
+  </section>
 
-<div class="box grey" id="doctors">
-  <div class="title">Our Doctors</div>
-  <div class="row">
-    <div class="card"><div class="sub">Dr. Anita Rao</div><div class="small">Cardiologist - 15 years experience</div><div class="small">Mon - Fri, 9 AM to 1 PM</div></div>
-    <div class="card"><div class="sub">Dr. Rahul Mehta</div><div class="small">Paediatrician - 10 years experience</div><div class="small">Mon - Sat, 10 AM to 4 PM</div></div>
-    <div class="card"><div class="sub">Dr. Sneha Iyer</div><div class="small">Emergency Physician - 8 years experience</div><div class="small">Daily, 24x7 rota</div></div>
+  <section id="doctors" class="alt" aria-labelledby="doctors-title">
+    <h2 id="doctors-title">Our Doctors</h2>
+    <div class="row">
+      <article><h3>Dr. Anita Rao</h3><p>Cardiologist, 15 years experience</p><p>Mon to Fri, 9 AM to 1 PM</p></article>
+      <article><h3>Dr. Rahul Mehta</h3><p>Paediatrician, 10 years experience</p><p>Mon to Sat, 10 AM to 4 PM</p></article>
+      <article><h3>Dr. Sneha Iyer</h3><p>Emergency Physician, 8 years experience</p><p>Daily, 24x7 rota</p></article>
+    </div>
+  </section>
+
+  <section id="book" aria-labelledby="book-title">
+    <h2 id="book-title">Book an Appointment</h2>
+    <form action="#" method="get">
+      <div class="field"><input type="text" placeholder="Name"></div>
+      <div class="field"><input type="text" placeholder="Email"></div>
+      <div class="field"><input type="text" placeholder="Phone"></div>
+      <div class="field"><input type="text" placeholder="Date (dd/mm/yyyy)"></div>
+      <div class="field"><select><option>Select doctor</option><option>Dr. Anita Rao</option><option>Dr. Rahul Mehta</option><option>Dr. Sneha Iyer</option></select></div>
+      <div class="field">Preferred time:
+        <input type="radio" name="t"> Morning <input type="radio" name="t"> Afternoon</div>
+      <div class="field"><textarea placeholder="Reason for visit"></textarea></div>
+      <button type="submit">Book</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <address>
+    <p>CityCare Hospital, 12 Health Street</p>
+    <p>Emergency: <a href="tel:108">108</a> | Phone: <a href="tel:+914012345678">040 1234 5678</a></p>
+  </address>
+  <p><small>&copy; 2026 CityCare Hospital</small></p>
+</footer>
+</body>
+</html>
